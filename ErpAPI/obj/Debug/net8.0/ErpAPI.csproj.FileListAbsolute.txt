@@ -1,0 +1,8 @@
+C:\Users\PICHAU\Desktop\ErpAPI\ErpAPI\obj\Debug\net8.0\ErpAPI.csproj.AssemblyReference.cache
+C:\Users\PICHAU\Desktop\ErpAPI\ErpAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\PICHAU\Desktop\ErpAPI\ErpAPI\obj\Debug\net8.0\ErpAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PICHAU\Desktop\ErpAPI\ErpAPI\obj\Debug\net8.0\ErpAPI.AssemblyInfoInputs.cache
+C:\Users\PICHAU\Desktop\ErpAPI\ErpAPI\obj\Debug\net8.0\ErpAPI.AssemblyInfo.cs
+C:\Users\PICHAU\Desktop\ErpAPI\ErpAPI\obj\Debug\net8.0\ErpAPI.csproj.CoreCompileInputs.cache
+C:\Users\PICHAU\Desktop\ErpAPI\ErpAPI\obj\Debug\net8.0\ErpAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\PICHAU\Desktop\ErpAPI\ErpAPI\obj\Debug\net8.0\ErpAPI.MvcApplicationPartsAssemblyInfo.cache
