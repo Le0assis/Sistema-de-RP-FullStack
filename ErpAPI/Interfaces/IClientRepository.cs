@@ -6,7 +6,7 @@ namespace ErpAPI.Interfaces
     {
         public List<Client> GetClients();
         public Client GetClientByEmail(string email);
-        public Client CreateClient(Client client);
+        public void CreateClient(Client client);
 
         public Client GetClientById(int id);
     }

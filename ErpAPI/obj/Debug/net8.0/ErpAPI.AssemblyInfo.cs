@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ErpAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d6ab1396d9793cc73311d8a08e0c960d31068341")]
 [assembly: System.Reflection.AssemblyProductAttribute("ErpAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ErpAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

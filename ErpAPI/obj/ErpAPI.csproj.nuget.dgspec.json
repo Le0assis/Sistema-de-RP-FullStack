@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\PICHAU\\Desktop\\ErpAPI\\ErpAPI\\ErpAPI.csproj": {}
+    "C:\\Users\\leonardo.assis\\Desktop\\Sistema-de-RP-FullStack\\ErpAPI\\ErpAPI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\PICHAU\\Desktop\\ErpAPI\\ErpAPI\\ErpAPI.csproj": {
+    "C:\\Users\\leonardo.assis\\Desktop\\Sistema-de-RP-FullStack\\ErpAPI\\ErpAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\PICHAU\\Desktop\\ErpAPI\\ErpAPI\\ErpAPI.csproj",
+        "projectUniqueName": "C:\\Users\\leonardo.assis\\Desktop\\Sistema-de-RP-FullStack\\ErpAPI\\ErpAPI.csproj",
         "projectName": "ErpAPI",
-        "projectPath": "C:\\Users\\PICHAU\\Desktop\\ErpAPI\\ErpAPI\\ErpAPI.csproj",
-        "packagesPath": "C:\\Users\\PICHAU\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\PICHAU\\Desktop\\ErpAPI\\ErpAPI\\obj\\",
+        "projectPath": "C:\\Users\\leonardo.assis\\Desktop\\Sistema-de-RP-FullStack\\ErpAPI\\ErpAPI.csproj",
+        "packagesPath": "C:\\Users\\leonardo.assis\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\leonardo.assis\\Desktop\\Sistema-de-RP-FullStack\\ErpAPI\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\PICHAU\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\leonardo.assis\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -50,6 +50,10 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
               "version": "[6.6.2, )"
@@ -74,7 +78,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
