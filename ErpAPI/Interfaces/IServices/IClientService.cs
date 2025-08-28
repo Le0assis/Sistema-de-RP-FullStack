@@ -1,6 +1,6 @@
 ﻿using ErpAPI.Entities;
 
-namespace ErpAPI.Interfaces
+namespace ErpAPI.Interfaces.IServices
 {
     public interface IClientService
     {

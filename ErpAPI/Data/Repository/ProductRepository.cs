@@ -1,6 +1,7 @@
 ﻿using ErpAPI.Data.Context;
 using ErpAPI.Entities;
 using ErpAPI.Interfaces;
+using ErpAPI.Interfaces.IRepository;
 
 namespace ErpAPI.Data.Repository
 {
@@ -12,15 +13,18 @@ namespace ErpAPI.Data.Repository
             _db = db;
         }
 
-        Product IProductRepository.CreateProduct(Product product)
+        public void IProductRepository.CreateProduct(Product product)
         {
 
-            throw new NotImplementedException();
+            _db.Products.Add(product);
         }
 
-        Product IProductRepository.GetProductById(int productId)
+        Product IProductRepository.FindById(Guid productId)
         {
-            throw new NotImplementedException();
+            return _db.Products
+                .Select(p => p)
+                .Where(p => p.Id == productId)
+                .First();
         }
 
         List<Product> IProductRepository.GetProducts()

@@ -1,5 +1,5 @@
 ﻿using ErpAPI.Entities;
-using ErpAPI.Interfaces;
+using ErpAPI.Interfaces.IServices;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ErpAPI.Controllers
@@ -19,7 +19,7 @@ namespace ErpAPI.Controllers
         public IActionResult GetProducts()
         {
             List<Product> products = _productService.GetProducts();
-            return Ok(products);  
+            return Ok(products);
         }
 
         [HttpPost(Name = "Createproduct")]

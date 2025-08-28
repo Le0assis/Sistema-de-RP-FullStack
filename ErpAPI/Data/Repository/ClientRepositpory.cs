@@ -1,39 +1,48 @@
 ﻿using ErpAPI.Data.Context;
 using ErpAPI.Entities;
 using ErpAPI.Interfaces;
+using ErpAPI.Interfaces.IRepositories;
 
-namespace ErpAPI.Data.Repository
+namespace ErpAPI.Data.Repositories
 {
-    public class ClientRepositpory : IClientRepository
+    public class ClientRepository : IClientRepository
     {
         private readonly DataContext _db;
 
-        public ClientRepositpory (DataContext db)
+        public ClientRepository(DataContext db)
         {
             _db = db;
         }
-        void IClientRepository.CreateClient(Client client)
+
+        public void CreateClient(Client client)
         {
             _db.Clients.Add(client);
         }
 
-        Client IClientRepository.GetClientByEmail(string email)
+        public Client GetClientByEmail(string email)
         {
             return _db.Clients
-                .Select (client => client)
-                .Where (client => client.Email == email)
-                .First ();
+                .Select(client => client)
+                .Where(Client => Client.Email.Equals(email))
+                .First();
         }
 
-        Client IClientRepository.GetClientById(int id)
+        public Client FindById(Guid Id)
         {
-            throw new NotImplementedException();
+            return _db.Clients.Select(c => c)
+                .Where(c => c.Id == Id)
+                .First();
         }
 
-        List<Client> IClientRepository.GetClients()
+        public List<Client> GetClients()
         {
-            List<Client> results = _db.Clients.ToList();
-            return results;
+            List<Client> result = _db.Clients
+                .Select(client => client)
+                .ToList();
+
+            return result;
         }
+
+
     }
 }

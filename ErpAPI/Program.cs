@@ -1,4 +1,4 @@
-using ErpAPI.Interfaces;
+using ErpAPI.Interfaces.IServices;
 using ErpAPI.Service;
 
 var builder = WebApplication.CreateBuilder(args);

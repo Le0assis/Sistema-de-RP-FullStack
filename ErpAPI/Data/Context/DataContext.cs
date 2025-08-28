@@ -1,5 +1,6 @@
 ﻿using ErpAPI.Entities;
 using Microsoft.EntityFrameworkCore;
+using System.Reflection.Metadata;
 
 namespace ErpAPI.Data.Context
 {
@@ -11,7 +12,6 @@ namespace ErpAPI.Data.Context
 
         public DataContext(DbContextOptions<DataContext> options) : base(options)
         {
-
         }
 
         public override void OnModelCreating(ModelBuilder modelBuilder)
@@ -23,17 +23,13 @@ namespace ErpAPI.Data.Context
                 .HasKey(product => product.Id);
 
             modelBuilder.Entity<Sale>()
-                .HasKey(sale => sale.Id)
-                .HasOne(sale => sale.Product)
-                .WithMany(prod => prod.Sales)
-                .HasForeing(sale => sale.ProductId)
-                .HasOne(sale => sale.Client)
-                .WithMany(client => client.Sales)
-                .HasForeing(sale => sale.ClientId);
+                .HasKey(sale => sale.Id);
 
-            OnModelCreatingPartial(modelBuilder);
+            modelBuilder.Entity<Sale>()
+               .HasOne(b => b.Client)
+               .WithMany(p => p.Sales)
+               .HasForeignKey(p => p.ClientId);
+
         }
-
-        partial void OnModelCreatingPartial(ModelBuilder modelBuilder);
     }
 }

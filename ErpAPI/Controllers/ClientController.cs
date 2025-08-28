@@ -1,5 +1,5 @@
 ﻿using ErpAPI.Entities;
-using ErpAPI.Interfaces;
+using ErpAPI.Interfaces.IServices;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ErpAPI.Controllers
@@ -19,7 +19,7 @@ namespace ErpAPI.Controllers
         public IActionResult GetClients()
         {
             List<Client> clients = _clientService.GetClients();
-            return Ok(clients);  
+            return Ok(clients);
         }
 
         [HttpPost(Name = "CreateClient")]
